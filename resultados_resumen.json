@@ -1,0 +1,49 @@
+{
+  "estado_solver": 1,
+  "mensaje": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+  "tiempo_s": 1500.19,
+  "objetivo_MXN": 201168.92495000092,
+  "objetivo_recalculado_MXN": 201168.92495000098,
+  "desglose_MXN": {
+    "compra": 200065.87800000087,
+    "mantenimiento": 616.1069500000904,
+    "merma": 5.200000000000002,
+    "transporte": 481.74
+  },
+  "viajes": {
+    "W": 21,
+    "D": 180,
+    "V": 180
+  },
+  "cota_dual_BB": 201128.62947501824,
+  "gap_relativo_BB": 0.0002003066576643986,
+  "relajacion_LP_MXN": 200253.77013865122,
+  "gap_vs_relajacion_%": 0.45491857729873164,
+  "LP_z_fijo_primal": 201168.9249500011,
+  "LP_z_fijo_dual": 201168.92495000004,
+  "LP_z_fijo_dif_abs": 1.0477378964424133e-09,
+  "residual_dual_max": 1.1823875212257917e-14,
+  "viol_dual_mu_pos": 0.0,
+  "holgura_complementaria_max": 5.93549209781963e-11,
+  "infactibilidad_por_bloque": {
+    "balance_(3)": 3.9534597817691974e-11,
+    "capacidad_(4)": 0.0,
+    "vida_util_(5)": 0.0,
+    "bigM_(6)": 8.51514414534907e-11,
+    "no_negatividad_(7)": 1.250142546213621e-10,
+    "integralidad_z": 1.1841807844914958e-12,
+    "z_en_{0,1}": 0.0
+  },
+  "infactibilidad_max": 1.250142546213621e-10,
+  "uso_max_refrigeracion_L": 103.19999999999995,
+  "uso_medio_refrigeracion_L": 36.04375000000495,
+  "merma_total_unidades": 0.20000000000000007,
+  "costo_politica_JIT_MXN": 204209.82060000036,
+  "ahorro_vs_JIT_MXN": 3040.8956499994383,
+  "dimension": {
+    "continuas": 9180,
+    "binarias": 540,
+    "igualdades": 3060,
+    "desigualdades": 6300
+  }
+}

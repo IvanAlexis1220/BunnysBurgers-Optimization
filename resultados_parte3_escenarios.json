@@ -1,0 +1,187 @@
+[
+  {
+    "escenario": "S0_Baseline",
+    "parametros": {
+      "K_w": 22.94,
+      "V_cap": 2250.0,
+      "peak_mult": 1.0
+    },
+    "MILP": {
+      "costo_total_MXN": 201173.5,
+      "compra_MXN": 200065.88,
+      "mantenimiento_MXN": 574.8,
+      "merma_MXN": 5.2,
+      "transporte_MXN": 527.62,
+      "viajes_W": 23,
+      "merma_unidades": 0.2,
+      "uso_max_refri_L": 100.62,
+      "dias_refri_activa": 0,
+      "cota_dual_MXN": 200822.94,
+      "gap_relativo_%": 0.1743,
+      "max_violacion_primal": 1.3650440484779468e-12,
+      "tiempo_s": 120.08
+    },
+    "Heuristics": {
+      "JIT": {
+        "costo_total_MXN": 204230.17,
+        "viajes_W": 178,
+        "uso_max_refri_L": 98.03,
+        "factible_refri": true
+      },
+      "Periodic_R7": {
+        "costo_total_MXN": 201467.33,
+        "viajes_W": 26,
+        "uso_max_refri_L": 116.9,
+        "factible_refri": true
+      }
+    }
+  },
+  {
+    "escenario": "S1_High_Fuel",
+    "parametros": {
+      "K_w": 50.0,
+      "V_cap": 2250.0,
+      "peak_mult": 1.0
+    },
+    "MILP": {
+      "costo_total_MXN": 201832.32,
+      "compra_MXN": 200065.88,
+      "mantenimiento_MXN": 611.24,
+      "merma_MXN": 5.2,
+      "transporte_MXN": 1150.0,
+      "viajes_W": 23,
+      "merma_unidades": 0.2,
+      "uso_max_refri_L": 107.25,
+      "dias_refri_activa": 0,
+      "cota_dual_MXN": 201002.93,
+      "gap_relativo_%": 0.4109,
+      "max_violacion_primal": 4.735797716009994e-13,
+      "tiempo_s": 120.09
+    },
+    "Heuristics": {
+      "JIT": {
+        "costo_total_MXN": 209046.85,
+        "viajes_W": 178,
+        "uso_max_refri_L": 98.03,
+        "factible_refri": true
+      },
+      "Periodic_R7": {
+        "costo_total_MXN": 202170.89,
+        "viajes_W": 26,
+        "uso_max_refri_L": 116.9,
+        "factible_refri": true
+      }
+    }
+  },
+  {
+    "escenario": "S2_Threshold_Cap",
+    "parametros": {
+      "K_w": 22.94,
+      "V_cap": 100.0,
+      "peak_mult": 1.0
+    },
+    "MILP": {
+      "costo_total_MXN": 201199.73,
+      "compra_MXN": 200065.88,
+      "mantenimiento_MXN": 601.03,
+      "merma_MXN": 5.2,
+      "transporte_MXN": 527.62,
+      "viajes_W": 23,
+      "merma_unidades": 0.2,
+      "uso_max_refri_L": 98.03,
+      "dias_refri_activa": 0,
+      "cota_dual_MXN": 200834.42,
+      "gap_relativo_%": 0.1816,
+      "max_violacion_primal": 9.872324846769718e-14,
+      "tiempo_s": 120.1
+    },
+    "Heuristics": {
+      "JIT": {
+        "costo_total_MXN": 204230.17,
+        "viajes_W": 178,
+        "uso_max_refri_L": 98.03,
+        "factible_refri": true
+      },
+      "Periodic_R7": {
+        "costo_total_MXN": 201467.33,
+        "viajes_W": 26,
+        "uso_max_refri_L": 116.9,
+        "factible_refri": false
+      }
+    }
+  },
+  {
+    "escenario": "S3_Severe_Cap",
+    "parametros": {
+      "K_w": 22.94,
+      "V_cap": 40.0,
+      "peak_mult": 1.0
+    },
+    "MILP": {
+      "costo_total_MXN": 206215.32,
+      "compra_MXN": 202268.4,
+      "mantenimiento_MXN": 274.34,
+      "merma_MXN": 2571.47,
+      "transporte_MXN": 1101.12,
+      "viajes_W": 48,
+      "merma_unidades": 122.675,
+      "uso_max_refri_L": 40.0,
+      "dias_refri_activa": 1,
+      "cota_dual_MXN": 205922.03,
+      "gap_relativo_%": 0.1422,
+      "max_violacion_primal": 2.32314167902814e-14,
+      "tiempo_s": 120.06
+    },
+    "Heuristics": {
+      "JIT": {
+        "costo_total_MXN": 204230.17,
+        "viajes_W": 178,
+        "uso_max_refri_L": 98.03,
+        "factible_refri": false
+      },
+      "Periodic_R7": {
+        "costo_total_MXN": 201467.33,
+        "viajes_W": 26,
+        "uso_max_refri_L": 116.9,
+        "factible_refri": false
+      }
+    }
+  },
+  {
+    "escenario": "S4_Peak_Demand_30",
+    "parametros": {
+      "K_w": 22.94,
+      "V_cap": 2250.0,
+      "peak_mult": 1.3
+    },
+    "MILP": {
+      "costo_total_MXN": 218331.3,
+      "compra_MXN": 217219.65,
+      "mantenimiento_MXN": 624.71,
+      "merma_MXN": 5.2,
+      "transporte_MXN": 481.74,
+      "viajes_W": 21,
+      "merma_unidades": 0.2,
+      "uso_max_refri_L": 100.62,
+      "dias_refri_activa": 0,
+      "cota_dual_MXN": 218026.08,
+      "gap_relativo_%": 0.1398,
+      "max_violacion_primal": 3.908020573817339e-10,
+      "tiempo_s": 120.08
+    },
+    "Heuristics": {
+      "JIT": {
+        "costo_total_MXN": 221381.18,
+        "viajes_W": 178,
+        "uso_max_refri_L": 98.03,
+        "factible_refri": true
+      },
+      "Periodic_R7": {
+        "costo_total_MXN": 218680.5,
+        "viajes_W": 26,
+        "uso_max_refri_L": 131.01,
+        "factible_refri": true
+      }
+    }
+  }
+]
