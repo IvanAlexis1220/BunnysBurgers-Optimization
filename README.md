@@ -5,8 +5,6 @@
 **Institution:** Universidad de las Américas Puebla (UDLAP)  
 *Date:** December 4, 2026  
 
-# Cost-Minimizing Lot-Sizing and Perishable Inventory Management under Refrigeration and Shelf-Life Constraints
-
 This repository contains the complete computational package, mathematical verification scripts, and reproducible experimental benchmarks accompanying the research study **"Cost-Minimizing Lot-Sizing and Perishable Inventory Management under Refrigeration and Shelf-Life Constraints: A Mixed-Integer Linear Programming Study"** (*Universidad de las Américas Puebla*, December 2026).
 
 ## Overview
